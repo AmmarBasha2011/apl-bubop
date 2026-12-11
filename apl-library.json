@@ -1,0 +1,20 @@
+{
+  "name": "bubop",
+  "package": "bubop",
+  "version": "1.0.0",
+  "title": "مكتبة bubop للغة APL",
+  "description": "مكتبة bubop للغة APL. كلمات عربية للغة APL تلف حزمة bubop.",
+  "entry": "bubop_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "bubop"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "bubop"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-bubop"
+}
